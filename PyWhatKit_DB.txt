@@ -1,0 +1,34 @@
+Date: 29/3/2026
+Time: 11:21
+Phone Number: +919884459716
+Message: 🏥 Medical Vital Sign Monitor Activated✅ System is ready!📊 Sending vital signs graphs every 60 seconds⏰ Started: 2026-03-29 11:21:10
+--------------------
+Date: 29/3/2026
+Time: 11:21
+Phone Number: +919884459716
+Image: C:\Users\Vishwalochan\OneDrive\Pictures\Documents\PlatformIO\Projects\modulation_project\current_graph.png
+Caption: 📊 Vital Signs Update⏰ 11:21:37📈 Avg Message: 35.57🔊 Avg Noise: -0.10📡 Avg SNR: 13.91 dB
+--------------------
+Date: 29/3/2026
+Time: 11:23
+Phone Number: +919884459716
+Image: C:\Users\Vishwalochan\OneDrive\Pictures\Documents\PlatformIO\Projects\modulation_project\current_graph.png
+Caption: 📊 Vital Signs Update⏰ 11:23:01📈 Avg Message: 37.52🔊 Avg Noise: 0.05📡 Avg SNR: 8.59 dB
+--------------------
+Date: 29/3/2026
+Time: 11:24
+Phone Number: +919884459716
+Image: C:\Users\Vishwalochan\OneDrive\Pictures\Documents\PlatformIO\Projects\modulation_project\current_graph.png
+Caption: 📊 Vital Signs Update⏰ 11:24:26📈 Avg Message: 37.49🔊 Avg Noise: -0.36📡 Avg SNR: 9.15 dB
+--------------------
+Date: 29/3/2026
+Time: 11:25
+Phone Number: +919884459716
+Image: C:\Users\Vishwalochan\OneDrive\Pictures\Documents\PlatformIO\Projects\modulation_project\current_graph.png
+Caption: 📊 Vital Signs Update⏰ 11:25:53📈 Avg Message: 37.51🔊 Avg Noise: -0.02📡 Avg SNR: 9.26 dB
+--------------------
+Date: 29/3/2026
+Time: 11:29
+Phone Number: +919884459716
+Message: 🏥 Medical Vital Sign Monitor Activated✅ System is ready!📊 Sending vital signs graphs every 3-4 minutes⏰ Started: 2026-03-29 11:29:37
+--------------------
